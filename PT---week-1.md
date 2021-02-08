@@ -7,25 +7,21 @@
 
 ## Job stories
 1.  `Wanneer ik` voor het eerst op een app/website kom dan `wil ik` graag een account kunnen maken hiervoor `zodat` ik mijn gegevens kan opslaan en deze later terug kan vinden.
-2. `wanneer ik` iets op de matching app tegen kom wat mij aanspreekt op basis van mijn voorkeuren dan `wil ik` graag dit item / deze persoon kunnen liken `zodat ik` dit later in een overzicht kan zien met mijn gekozen opties.
-3. `Wanneer ik` een matching app gebruik dan `wil ik` graag dingen vinden die mij aanspreken op basis van min gekozen voorkeuren `zodat` ik niet irrelevante informatie voor mij getoond krijg.
+2. `wanneer ik` iets of iemand op de matching app tegen kom wat mij aanspreekt op basis van mijn voorkeuren dan `wil ik` graag dit item / deze persoon kunnen liken `zodat ik` dit later in een overzicht kan zien met mijn gekozen opties.
+3. `Wanneer ik` een matching app gebruik dan `wil ik` graag dingen vinden die mij aanspreken op basis van mijn gekozen voorkeuren `zodat` ik niet irrelevante informatie voor mij getoond krijg.
 4. `Wanneer ik` een account heb voor iets waar ik op ben geabonneerd dan `wil ik` graag  mijn account kunnen aanpassen indien nodig `zodat ik` zelf de touwtjes in handen heb en dingen kan aanpassen indien nodig.
 5. `Wanneer ik` een account heb op een matching app en ik ben gematcht met iets wat dezelfde voorkeuren als mij heeft dan `wil ik` graag met deze persoon kunnen praten `zodat we` samen een leuk gesprek kunnen hebben over dingen die ons interesseren.
 
-De job Story waarmee ik verder wil gaan is nummer 5, de chatting feature.
-
+De job Story waarmee ik verder wil gaan is nummer 2, het like systeem.
 ## Requirements list
-* 	Gebruiker moet ingelogd zijn
-*	Gebruiker moet chats kunnen terug lezen
-*       Gebruiker moet chats kunnen terug vinden
-*	Gebruiker moet chats kunnen starten met gematchte profielen
-*	Gebruiker moet een chat kunnen verwijderen
-*	Gebruiker moet berichten kunnen verzenden
-*	Gebruiker moet berichten kunnen ontvangen
-*	Gebruiker moet veilig berichten kunnen versturen (encryption)
-*	Gebruiker moet een gematcht profiel kunnen blokkeren 
-*	Gebruiker moet een profiel van een match kunnen bekijken
-*	Gebruiker moet een status hebben van het verstuurde bericht (verzonden, ontvangen, gelezen)
+*  	Gebruiker moet ingelogd zijn
+*	Gebruiker moet kunnen liken (een heart / plus / like / Iets met gamen? Icon)
+*	Gebruiker moet kunnen disliken (een kruis / cancel / dislike Icon)
+*	Gebruiker moet een overzicht kunnen zien van de gelikete profielen waarmee een match is
+*	Profielen die zijn geliket moeten in een database komen te staan
+*	Gebruiker moet een like / dislike ongedaan kunnen maken
+*	Gebruiker moet een gematcht profiel kunnen blokkeren
+*	Gebruiker moet een geblokkeerd profiel kunnen deblokkeren.
 
 ## Target Audience
 Ik wil graag gamers bij elkaar brengen. Dus gamers die dezelfde console hebben en dezelfde games spelen. Hierdoor zou je een vriendenkring kunnen opbouwen waarmee je altijd samen kan gamen.

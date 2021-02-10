@@ -8,3 +8,5 @@
 ## Frontend
 * [Front-end Week 1: Progressive Enhancement Findings](https://github.com/basv1996/Matching-application/wiki/Front-end-Week-1:-Progressive-Enhancement-Findings)
 
+## Notities
+* [Mastering Markdown](https://github.com/basv1996/Matching-application/wiki/Mastering-Markdown)

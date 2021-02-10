@@ -1,6 +1,7 @@
 # Progressive Enhancement
 Progressive Enhancement (PE) is het principe om te beginnen met een solide basis (de kern) en hier later verbeteringen (technische functies) aan toe te voegen. Een voorbeeld hiervan is een taart. Je begint met een goede kernbasis van de taart (HTML), deze smeer je hierna in met de glazuur laag (CSS) en gaat hierna pas de toppings (JS) aan toe voegen.
 Een andere manier om naar PE te kijken is door dit te vergelijken met liften en roltrappen. Wanneer een lift namelijk buiten werking is dan heb je er niks meer aan. Maar wanneer een roltrap buiten werking is dan is deze nog steeds bruikbaar als een normale trap.(Heilmann 2012)
+![PE Example with cake](https://github.com/basv1996/Matching-application/blob/main/public/img/imgWiki/PE_cake_example.png)
 
 # Core principes
 * Basisinhoud moet toegankelijk zijn voor alle webbrowsers.

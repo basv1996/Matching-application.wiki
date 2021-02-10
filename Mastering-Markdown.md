@@ -40,7 +40,9 @@ __Bold__ `__Bold__` of `**Bold**`
 
 # HTML
 > Blockquotes `> Blockquotes`  
-<p>This is a paragraph</p> `<p>This is a paragraph</p> `
+<p>This is a paragraph</p>  
+```html
+<p>This is a paragraph</p>```
 
 # Grey background / code blocks
 

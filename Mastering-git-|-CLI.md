@@ -1,1 +1,40 @@
-# hoi
+# CLI commands
+```
+New folder: mkdir <foldername>  
+Go to folder: cd <foldername>  
+show items in the folder: ls  
+show everything in the folder: ls -a  
+Print working directory: pwd  
+Create a file: touch <fileName>  
+Remove: rm  
+Move: mv  
+Copy: cp  
+
+```
+
+# GIT
+```
+Start a git project in a folder: git init  
+Check folder status: git status  
+Add a file: git add <filename> or git add . (git add all)  
+committing changes: git commit -m "message"  
+Checking if there are any changes: git diff
+```
+# commiting and connecting to git
+```
+Connecting with github: git remote add origin <url from github.git>  
+Een respo lokaal binnen halen: git clone <url from github.git>  
+Pushing from local folder to github: git push origin master
+```
+
+# Updating and merching
+```
+Lokale repo update: git pull  
+Branch samenvoegen met actieve branch: git merge <branch>  
+bestanden opnieuw toevoegen aan lokale repo: git add <filename>  
+aangepaste code bekijken: git diff <source_branch> <target_branch>  
+```
+
+# Bronnen
+* Dudler, R. (z.d.). Git - een simpele uitleg - no deep shit! Geraadpleegd op 11 februari 2021, van https://rogerdudler.github.io/git-guide/index.nl.html  
+* Adding an existing project to GitHub using the command line - GitHub Docs. (z.d.). Geraadpleegd op 11 februari 2021, van https://docs.github.com/en/github/importing-your-projects-to-github/adding-an-existing-project-to-github-using-the-command-line

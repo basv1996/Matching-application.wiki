@@ -10,4 +10,4 @@
 
 ## Notities
 * [Mastering Markdown](https://github.com/basv1996/Matching-application/wiki/Mastering-Markdown)
-* [Matering GIT & CLI](https://github.com/basv1996/Matching-application/wiki/Mastering-GIT-and-CLI)
+* [Mastering GIT & CLI](https://github.com/basv1996/Matching-application/wiki/Mastering-GIT-and-CLI)

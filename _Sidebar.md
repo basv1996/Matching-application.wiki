@@ -22,7 +22,7 @@
 ## Client-side
 * [JavaScript concepts]()   
 * [Component]()
-* [Front-end: Scope]()
+* [Front-end: Scope](https://github.com/basv1996/Matching-application/wiki/Scope)
 * [Front-end: Context]()
 
 ## Meta

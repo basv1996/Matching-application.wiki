@@ -22,6 +22,8 @@
 ## Client-side
 * [JavaScript concepts]()   
 * [Component]()
+* [Front-end: Scope]()
+* [Front-end: Context]()
 
 ## Meta
 * [Feedback]()  

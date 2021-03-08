@@ -27,6 +27,7 @@ De job Story waarmee ik verder wil gaan is nummer 2, het like systeem.
 Ik wil graag gamers bij elkaar brengen. Dus gamers die dezelfde console hebben en dezelfde games spelen. Hierdoor zou je een vriendenkring kunnen opbouwen waarmee je altijd samen kan gamen.
 
 ## Napkin wireframe
+![napkin wireframe](https://github.com/basv1996/Matching-application/blob/main/public/img/imgWiki/wireframe_projectTech_napkinStyle.png)
 
 ## Technical Research
 Ik ben zelf op onderzoek uit geweest voor de terminal. Ik wou graag meer commando's leren voor de terminal aangezien mij dit wel handig leek. Ik ben tijdens de opdrachten tegen wat probelemen aangelopen en heb hier veel onderzoek naar gedaan om dit te verhelpen.

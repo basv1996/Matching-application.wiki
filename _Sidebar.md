@@ -17,13 +17,13 @@
 
 ## Server-side
 * [Templating engine](https://github.com/basv1996/Matching-application/wiki/Research-Template-Engines)  
-* [Database structure]()   
+* [Database structure](https://github.com/basv1996/Matching-application/wiki/DB-Structure)   
 
 ## Client-side
 * [JavaScript concepts]()   
 * [Component]()
 * [Front-end: Scope](https://github.com/basv1996/Matching-application/wiki/Scope)
-* [Front-end: Context]()
+* [Front-end: Context](https://github.com/basv1996/Matching-application/wiki/Context)
 
 ## Meta
 * [Feedback]()  

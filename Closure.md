@@ -5,8 +5,8 @@ In the example below the `outerFunction()` will create a variable myVar that it 
 ```javascript
 function outerFunction() {
   var myVar = "Hello World!"; // myVar is a local variable created by outerFunction
-  function innerFunction() { // this is the inner function (a closure)
-    alert(myVar); // use variable in the outer function
+    function innerFunction() { // this is the inner function (a closure)
+      alert(myVar); // use variable in the outer function
   }
   innerFunction()
 }

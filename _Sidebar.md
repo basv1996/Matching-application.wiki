@@ -22,8 +22,12 @@
 ## Client-side
 * [JavaScript concepts]()   
 * [Component]()
+* [Front-end: Progressive Enhancement](https://github.com/basv1996/Matching-application/wiki/Front-end-Week-1:-Progressive-Enhancement-Findings)  
+* [Front-end: codePlan](https://github.com/basv1996/Matching-application/wiki/Interface(codePlan))  
 * [Front-end: Scope](https://github.com/basv1996/Matching-application/wiki/Scope)
 * [Front-end: Context](https://github.com/basv1996/Matching-application/wiki/Context)
+* [Front-end: Hoisting](https://github.com/basv1996/Matching-application/wiki/Hoisting)
+* [Front-end: Closure](https://github.com/basv1996/Matching-application/wiki/Closure)
 
 ## Meta
 * [Feedback]()  

@@ -1,5 +1,5 @@
 ## Concept
-* [Ideas & concept]() 
+* [Ideas & concept](https://github.com/basv1996/Matching-application/wiki/Ideas-&-Concept) 
 * [Job stories](https://github.com/basv1996/Matching-application/wiki/PT---week-1#job-stories)
 * [requirement list](https://github.com/basv1996/Matching-application/wiki/PT---week-1#requirements-list)  
 * [Interface(codePlan)](https://github.com/basv1996/Matching-application/wiki/Interface(codePlan))   
@@ -12,7 +12,7 @@
 * [Markdown](https://github.com/basv1996/Matching-application/wiki/Mastering-Markdown)   
 * [Coding Standards]()  
 * [Linters](https://github.com/basv1996/Matching-application/wiki/Linters)   
-* [Deployment]() 
+* [Deployment](https://projtechmatchappbasv.herokuapp.com/) 
 
 
 ## Server-side

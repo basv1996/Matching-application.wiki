@@ -10,7 +10,7 @@
 * [Text Editor](https://github.com/basv1996/Matching-application/wiki/Editors)   
 * [Command Line](https://github.com/basv1996/Matching-application/wiki/Mastering-GIT-and-CLI)
 * [Markdown](https://github.com/basv1996/Matching-application/wiki/Mastering-Markdown)   
-* [Coding Standards]()  
+* [Coding Standards](https://github.com/basv1996/Matching-application/wiki/Coding-Standards)  
 * [Linters](https://github.com/basv1996/Matching-application/wiki/Linters)   
 * [Deployment](https://projtechmatchappbasv.herokuapp.com/) 
 

@@ -27,7 +27,5 @@
 * [Front-end: Hoisting](https://github.com/basv1996/Matching-application/wiki/Hoisting)
 * [Front-end: Closure](https://github.com/basv1996/Matching-application/wiki/Closure)
 
-## Meta
-* [Feedback]()  
-* [Progress]()   
+## Meta  
 * [Resources](https://github.com/basv1996/Matching-application/wiki/Resources)

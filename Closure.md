@@ -23,4 +23,4 @@ The advantage of using closures in your code is to preserve local variables with
 * JavaScript Function Closures. (z.d.). Geraadpleegd op 9 maart 2021, van https://www.w3schools.com/js/js_function_closures.asp
 * Elliott, E. (2020, 26 augustus). Master the JavaScript Interview: What is a Closure? Geraadpleegd op 9 maart 2021, van https://medium.com/javascript-scene/master-the-javascript-interview-what-is-a-closure-b2f0d2152b36
 * Closures - JavaScript | MDN. (z.d.). Geraadpleegd op 9 maart 2021, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
-* Huang, E. (2020, 3 juni). What is really so special about JavaScript Closures? Geraadpleegd op 3 september 2021, van https://levelup.gitconnected.com/what-is-really-so-special-about-javascript-closures-5701f8e4229f
+* Huang, E. (2020, 3 juni). What is really so special about JavaScript Closures? Geraadpleegd op 9 maart 2021, van https://levelup.gitconnected.com/what-is-really-so-special-about-javascript-closures-5701f8e4229f

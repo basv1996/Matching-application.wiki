@@ -62,3 +62,6 @@ var x = document.querySelector("body main section p a:first-of-type");
 ` ```javascript
 var x = document.querySelector("body main section p a:first-of-type");
 ``` `
+
+## Sources
+* A. (z.d.). Adam-p/markdown-here. Geraadpleegd op 10 februari 2021, van https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet

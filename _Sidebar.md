@@ -3,7 +3,7 @@
 * [Job stories](https://github.com/basv1996/Matching-application/wiki/PT---week-1#job-stories)
 * [requirement list](https://github.com/basv1996/Matching-application/wiki/PT---week-1#requirements-list)  
 * [Interface(codePlan)](https://github.com/basv1996/Matching-application/wiki/Interface(codePlan))   
-* [Design & Styling]()   
+* [Design & Styling](https://github.com/basv1996/Matching-application/wiki/Edit&Styling)   
 
 ## Configuration
 * [Version Control](https://github.com/basv1996/Matching-application/wiki/Mastering-GIT-and-CLI)  

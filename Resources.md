@@ -38,3 +38,4 @@
 * Elliott, E. (2020, 26 augustus). Master the JavaScript Interview: What is a Closure? Geraadpleegd op 9 maart 2021, van https://medium.com/javascript-scene/master-the-javascript-interview-what-is-a-closure-b2f0d2152b36
 * Closures - JavaScript | MDN. (z.d.). Geraadpleegd op 9 maart 2021, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
 * Huang, E. (2020, 3 juni). What is really so special about JavaScript Closures? Geraadpleegd op 3 september 2021, van https://levelup.gitconnected.com/what-is-really-so-special-about-javascript-closures-5701f8e4229f
+* Ld, L. (2020, 26 augustus). 🌱 Complete REST API with MongoDB Atlas cloud, Node, and Express in 10 minutes. Geraadpleegd op 3 maart 2021, van https://dev.to/lennythedev/rest-api-with-mongodb-atlas-cloud-node-and-express-in-10-minutes-2ii1

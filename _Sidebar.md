@@ -20,8 +20,6 @@
 * [Database structure](https://github.com/basv1996/Matching-application/wiki/DB-Structure)   
 
 ## Client-side
-* [JavaScript concepts]()   
-* [Component]()
 * [Front-end: Progressive Enhancement](https://github.com/basv1996/Matching-application/wiki/Front-end-Week-1:-Progressive-Enhancement-Findings)  
 * [Front-end: codePlan](https://github.com/basv1996/Matching-application/wiki/Interface(codePlan))  
 * [Front-end: Scope](https://github.com/basv1996/Matching-application/wiki/Scope)

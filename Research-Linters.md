@@ -1,3 +1,4 @@
+![JSLint vs JSHint vs ESLint](https://github.com/basv1996/Matching-application/blob/main/public/img/imgWiki/Linters_VS.png)
 ## What are linters?
 A `linter` is a tool that can analyze your code and it will show you errors, bugs, styling errors and other "suspicious" constructs. So a linter can help you debug your code. A linter will give back a report with the line numbers and tell you how to fix the "problem".
 

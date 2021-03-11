@@ -21,6 +21,7 @@ ESLint is most recent linter in this list. This linter is great when you want to
 
 ## Which one to chose?
 > "I chose you ESLint"
+
 ESLint is a great choice to use as a linter when wanting to check coding styles and checking the code for bugs and errors. 
 
 

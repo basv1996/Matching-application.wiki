@@ -3,3 +3,5 @@ The idea of my matching application is to find new friends for gamers. Most game
 
 ## Idea
 This idea comes from a real life example, me. I like playing games on the playstation and PC but my friends they own an XBOX, and older version playstation and the PC gamers just likes different games than I do. So I would love to find some online gamer friends to play with instead of being placed with random players in a match everytime I'm trying to play a game or mission in multiple player mode.
+
+## Research

@@ -1,3 +1,5 @@
+![editors](https://github.com/basv1996/Matching-application/blob/main/public/img/imgWiki/Texteditors_VS.png)
+
 ## Editor
 ### Brackets
 Before I started creating this matching application I always worked with the text editor brackets. It just felt safe because I had been using it for the past 5 years. I had some good extensions installed that made my code prettier and some debugging extensions. I really loved the live preview feature it has. But I guess it's time to change now. Learning a new programming language so maybe another editor is better for this job.

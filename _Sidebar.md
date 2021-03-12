@@ -29,4 +29,5 @@
 * [Front-end: Closure](https://github.com/basv1996/Matching-application/wiki/Closure)
 
 ## Meta  
+* [Feedback](https://github.com/basv1996/Matching-application/wiki/Feedback)
 * [Resources](https://github.com/basv1996/Matching-application/wiki/Resources)

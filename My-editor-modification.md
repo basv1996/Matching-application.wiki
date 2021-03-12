@@ -9,8 +9,12 @@ I looked into the marketplace of visual studio code. And I couldn’t really fin
 
 ### Prettier in action
 ![Prettier how it works](https://github.com/basv1996/Matching-application/blob/main/public/img/imgWiki/Prettier_in_Action.gif)
+
+### Linter in action
+![ESlint in action](https://github.com/basv1996/Matching-application/blob/main/public/img/imgWiki/ESLint_inAction.gif)
 ## Sources
 * Microsoft. (2016, 14 april). Visual Studio Code Themes. Geraadpleegd op 24 februari 2021, van https://code.visualstudio.com/docs/getstarted/themes
 *  Microsoft. (2016, 14 april). Visual Studio Code User and Workspace Settings. Geraadpleegd op 24 februari 2021, van https://code.visualstudio.com/docs/getstarted/settings
 * ESLint - Visual Studio Marketplace. (z.d.). Geraadpleegd op 26 februari 2021, van https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint
+* Kris Foster. (2020, 15 april). Visual Studio Code + ESLint Setup Guide. Geraadpleegd op 12 maart 2021, van https://www.youtube.com/watch?v=VtGcELANPgU
 * Prettier - Code formatter - Visual Studio Marketplace. (z.d.). Geraadpleegd op 26 februari 2021, van https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode

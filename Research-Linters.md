@@ -19,13 +19,20 @@ JSHint comes with a lot of sensible defaults but allows way more configuration. 
 ### ESLint
 ESLint is most recent linter in this list. This linter is great when you want to be in control of it all, it is extremely configurable. It will give you a concise output but this will include the rule name by default. So you'll know which rules in the code are causing the error messages. The rules list in the documentation. So ESLint is very flexible, very extensible, easy to understand the output and has the best ES6 support. The only problem with ESLint that it requires some configuration and it is a bit slow but that isn't an obstacle to worry about.
 
+## What does the marketplace tells us?
+The marketplace for VSC can tell us some additional information about the linters that won't show up in articles. So a good thing to look at it is when the linter extension was last updated. This will tell me if the extension is properly maintained. An other factor to look at is it's popularity. If a linter is downloaded a significant amount of times more than the other then this will mean it's more popular in the development community.
+| JSLint | JSHint | ESLint | 
+| ------------- |:-------------: | :-----: | 
+| Last update: 30-07-2016 | Last update: 10-11-2020 | Last update: 11-03-2021 | 
+| Downloads: 137,000  | Downloads: 1.8 Million | Downloads: 13.4 Million | 
+| Stars: 3.5 (4 reviews) | Stars: 4 (30 reviews) | Stars: 4.5 (161 reviews) |
+
+So according to this table it looks like that ESLint is the most popular and it is maintained better than the other linters. 
+
 ## Which one to chose?
 > "I chose you ESLint"
 
 ESLint is a great choice to use as a linter when wanting to check coding styles and checking the code for bugs and errors. 
-
-
-
 
 ## Sources
 * Guimarães, G. (2020, 4 december). What is a linter and why your team should use it? Geraadpleegd op 11 maart 2021, van https://sourcelevel.io/blog/what-is-a-linter-and-why-your-team-should-use-it

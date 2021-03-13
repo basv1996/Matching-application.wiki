@@ -2,6 +2,15 @@
 ## What are linters?
 A `linter` is a tool that can analyze your code and it will show you errors, bugs, styling errors and other "suspicious" constructs. So a linter can help you debug your code. A linter will give back a report with the line numbers and tell you how to fix the "problem".
 
+## Why use linters?
+Linting code is already part of JavaScript projects. But there are a lot of benefits a linter has to offer like:
+* Code readability 
+* Pre-code review
+* Finding errors before execution
+* Pre-established rules when working in a team
+
+Especially when you are working in a team project it's a great tool to establish rules for the project. When during the process a new member is ontroduced to the team it will help the newcomer avoid some undesired writing styles into the project
+
 ## Populair linters
 There are multiple linters for multiple coding languages. There are 3 linters for JavaScript that have been the most populair under the development community. These linters are:
 1. JSLint

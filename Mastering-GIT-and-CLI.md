@@ -1,5 +1,5 @@
 # My strategy
-My Git strategy is to commit my changes if I fixed something in my code and it works. There is no need into pushing something to github when I have a broken component in my app. So I commit my changes and I'll push the changes and the end of the week.
+My Git strategy is to commit my changes if I fixed something in my code and it works. There is no need into pushing something to github when I have a broken component in my app. So I commit my changes and I'll push the changes at the end of the week.
 
 # 7 Rules for Git commit messages  
 1. Seperate subject from body with a blank line  
@@ -10,19 +10,6 @@ My Git strategy is to commit my changes if I fixed something in my code and it w
 6. Wrap the body at 72 characters
 7. Use the body to explain *what* and *why* vs *how*
 
-# CLI commands
-```
-New folder: mkdir <foldername>  
-Go to folder: cd <foldername>  
-show items in the folder: ls  
-show everything in the folder: ls -a  
-Print working directory: pwd  
-Create a file: touch <fileName>  
-Remove: rm  
-Move: mv  
-Copy: cp  
-
-```
 
 # GIT
 ```
@@ -46,6 +33,21 @@ Branch samenvoegen met actieve branch: git merge <branch>
 bestanden opnieuw toevoegen aan lokale repo: git add <filename>  
 aangepaste code bekijken: git diff <source_branch> <target_branch>  
 ```
+
+# CLI commands
+```
+New folder: mkdir <foldername>  
+Go to folder: cd <foldername>  
+show items in the folder: ls  
+show everything in the folder: ls -a  
+Print working directory: pwd  
+Create a file: touch <fileName>  
+Remove: rm  
+Move: mv  
+Copy: cp  
+
+```
+
 
 # Bronnen
 * Dudler, R. (z.d.). Git - een simpele uitleg - no deep shit! Geraadpleegd op 11 februari 2021, van https://rogerdudler.github.io/git-guide/index.nl.html  

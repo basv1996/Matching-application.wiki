@@ -1,3 +1,6 @@
+# My strategy
+My Git strategy is to commit my changes if I fixed something in my code and it works. There is no need into pushing something to github when I have a broken component in my app. So I commit my changes and I'll push the changes and the end of the week.
+
 # 7 Rules for Git commit messages  
 1. Seperate subject from body with a blank line  
 2. Limit the subject line to 50 characters
@@ -6,9 +9,6 @@
 5. Use the imperative mood in the subject line
 6. Wrap the body at 72 characters
 7. Use the body to explain *what* and *why* vs *how*
-
-# My strategy
-My Git strategy is to commit my changes if I fixed something in my code and it works. There is no need into pushing something to github when I have a broken component in my app. So I commit my changes and I'll push the changes and the end of the week.
 
 # CLI commands
 ```

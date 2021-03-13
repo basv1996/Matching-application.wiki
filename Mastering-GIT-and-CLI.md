@@ -34,22 +34,7 @@ bestanden opnieuw toevoegen aan lokale repo: git add <filename>
 aangepaste code bekijken: git diff <source_branch> <target_branch>  
 ```
 
-# CLI commands
-```
-New folder: mkdir <foldername>  
-Go to folder: cd <foldername>  
-show items in the folder: ls  
-show everything in the folder: ls -a  
-Print working directory: pwd  
-Create a file: touch <fileName>  
-Remove: rm  
-Move: mv  
-Copy: cp  
-
-```
-
-
-# Bronnen
+# Sources
 * Dudler, R. (z.d.). Git - een simpele uitleg - no deep shit! Geraadpleegd op 11 februari 2021, van https://rogerdudler.github.io/git-guide/index.nl.html  
 * Adding an existing project to GitHub using the command line - GitHub Docs. (z.d.). Geraadpleegd op 11 februari 2021, van https://docs.github.com/en/github/importing-your-projects-to-github/adding-an-existing-project-to-github-using-the-command-line  
 * Beams, C. (2021, 27 januari). How to Write a Git Commit Message. Geraadpleegd op 11 februari 2021, van https://chris.beams.io/posts/git-commit/
